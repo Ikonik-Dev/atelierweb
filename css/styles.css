@@ -144,7 +144,7 @@ body {
   font-family: var(--police-texte);
   line-height: 1.6;
   text-align: left;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere; /* coupe aussi les très longs mots (codes d'erreur) dans les champs de formulaire */
 }
 
 main,

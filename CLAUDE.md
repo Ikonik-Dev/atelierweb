@@ -6,7 +6,7 @@
 >
 > Si une demande contredit une règle de ce fichier, **le signaler explicitement avant d'implémenter**. Ne jamais trancher en silence (voir section 5).
 
-**Dernière mise à jour** : 2026-11-23
+**Dernière mise à jour** : 2026-11-30
 
 ---
 
@@ -33,7 +33,7 @@
 
 - **FALC** (Facile à lire et à comprendre) : phrases courtes, une idée par phrase, mots du quotidien, tout mot technique expliqué.
 - **Analogies de la vie quotidienne en Île-de-France** : métro parisien, courrier postal, adresse postale, bibliothèque de quartier, feux de signalisation, etc.
-- Découpage : **9 séances** (5 séances du livret d'origine + 4 séances client/serveur, voir D-009, D-010 et D-012), illustrées par **9 illustrations**.
+- Découpage : **10 séances** (5 séances du livret d'origine + 4 séances client/serveur + 1 séance documentation et recherche, voir D-009, D-010, D-012 et D-013), illustrées par **9 illustrations**.
 
 ### 1.3 Objectif technique
 
@@ -217,7 +217,8 @@ culture-web/
 │   ├── seance-6.json           # Client et serveur : le trajet d'une page (D-009)
 │   ├── seance-7.json           # Enquête avec F12, onglet Réseau (D-009)
 │   ├── seance-8.json           # Ce que le serveur fabrique, ce que le navigateur garde (D-010)
-│   └── seance-9.json           # Adresses IP, ports et hébergement (D-012)
+│   ├── seance-9.json           # Adresses IP, ports et hébergement (D-012)
+│   └── seance-10.json          # Documentation technique et recherche de solutions (D-013)
 │
 └── assets/
     ├── polices/                # Polices locales et leurs licences SIL OFL (D-011)
@@ -579,4 +580,25 @@ Une entrée par évolution majeure : règle ajoutée, modifiée ou supprimée, n
   - les libellés des outils de développement (« Adresse distante », « Adresse » dans Firefox) varient selon le navigateur et sa langue ;
   - simplifications assumées pour un public FALC : plages privées sans notation CIDR, DHCP et NAT décrits par le « gardien » ;
   - questions et corrigés rédigés par une IA, à relire par le formateur ; test NVDA non réalisé (contenu seul). Chargement des 39 écrans vérifié en navigateur automatisé à 360 px de large.
+- **Sections du CLAUDE.md impactées** : 1.2, 3.1
+
+### D-013 — Séance 10 « Documentation technique et recherche de solutions »
+
+- **Date** : 2026-11-30
+- **Statut** : Acceptée (demandée par le formateur ; contenu à valider par lui, non essayé avec des stagiaires)
+- **Demandée ou validée par** : formateur
+- **Contexte** : journée « Documentation technique, Web et recherche de solutions » du lundi 30 novembre 2026, en télétravail, pour le même groupe. Organisation de D-009 et D-011 : autonomie, points sur Discord, preuve de travail envoyée sur Discord. Navigation libre sur Internet confirmée par le formateur.
+- **Décision** :
+  - ajout de `seance-10.json` : 12 étapes, 34 exercices `s10-e01` à `s10-e34`, dont 2 au choix (étape 11) ;
+  - contenu : les sources d'aide (documentation officielle, aide intégrée, forum, tutoriel, vidéo, IA) ; **mission 1** : lire l'aide `ipconfig /?` puis la page Microsoft Learn (syntaxe, crochets, paramètres, exemples) ; bien chercher (message exact entre guillemets, version, `site:`, signe moins, filtre de date) ; **mission 2** : trouver le code 429 sur MDN (Retry-After) ; les 5 questions avant d'appliquer une solution ; lire un fil de forum (date, réponse acceptée, commentaires, votes) ; **mission 3** : lire le README de cet atelier sur GitHub ; 3 cas de technicien (DNS_PROBE_FINISHED_NXDOMAIN, 0x80070005, script miracle) ; fiche de résolution en 6 rubriques ; étape au choix : vérifier une réponse d'IA dans la documentation ;
+  - les missions ne donnent pas d'adresse de page de documentation : le stagiaire la trouve avec le moteur de recherche, ce qui est la compétence travaillée ; chaque mission a un tableau « Ce que l'on voit » ;
+  - question d'ouverture reposée en fin de journée ; consignes « Pour rendre votre travail » (D-012) ;
+  - **seul changement hors contenu** : dans `css/styles.css`, `overflow-wrap: break-word` devient `anywhere`, pour que les longs codes d'erreur (DNS_PROBE_FINISHED_NXDOMAIN) se coupent dans les questions à 360 px de large. Aucun changement de HTML ni de JavaScript.
+- **Raison** : un technicien débutant ne connaît pas tout ; il doit savoir trouver, juger une source et documenter. La séance relie la vérification à la source (atelier IA) aux notions de Culture Web (codes HTTP, DNS, port, localhost, JSON).
+- **Conséquences et limites acceptées** :
+  - la mission 3 dépend du dépôt public `Ikonik-Dev/atelierweb` et de son README : si le README change, vérifier les exercices `s10-e23` à `s10-e25` ;
+  - les pages Microsoft Learn et MDN peuvent changer d'adresse ou de présentation ; les questions portent sur leur contenu (options d'ipconfig, définition du 429, Retry-After), vérifié le 2026-11-30 ;
+  - la mission 1 suppose Windows ; sur Mac, seule la partie en ligne se fait ;
+  - le changement de `overflow-wrap` est à reporter dans la feuille de l'atelier IA pour garder un style commun (D-011) ;
+  - questions et corrigés rédigés par une IA, à relire par le formateur ; test NVDA non réalisé. Chargement des 46 écrans vérifié en navigateur automatisé à 360 px de large, thèmes clair et sombre.
 - **Sections du CLAUDE.md impactées** : 1.2, 3.1

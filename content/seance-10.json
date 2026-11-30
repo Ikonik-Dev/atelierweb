@@ -1,0 +1,1460 @@
+{
+  "version": 1,
+  "id": "seance-10",
+  "titre": "Documentation technique et recherche de solutions",
+  "objectifs": [
+    "savoir où chercher de l'aide : documentation officielle, aide intégrée, forum, tutoriel, IA ;",
+    "lire une page de documentation : syntaxe, paramètres, exemples, version ;",
+    "écrire une bonne recherche à partir d'un message d'erreur ;",
+    "juger si une source est fiable, et lire un fil de forum sans se faire piéger ;",
+    "écrire une fiche de résolution, pour soi et pour les collègues."
+  ],
+  "etapes": [
+    {
+      "id": "s10-etape-1",
+      "titre": "Une nouvelle journée en autonomie",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Aujourd'hui, vous travaillez depuis chez vous. Vous avancez seul, à votre rythme."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un technicien ne connaît pas tout par cœur. Ce qu'il sait faire, c'est **trouver la réponse**, vérifier qu'elle est fiable, puis la noter pour la prochaine fois."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est le sujet de la journée : **trouver une solution soi-même, avec de bonnes sources.**"
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Le programme de la journée",
+          "elements": [
+            "Le matin : les étapes 2 à 6. Les sources d'aide, lire une documentation, bien chercher, la mission sur le code 429.",
+            "L'après-midi : les étapes 7 à 11. Trier les sources, lire un forum, lire la documentation de cet atelier, les cas du technicien, votre fiche de résolution.",
+            "Rendez-vous sur Discord avec le formateur : au début de la journée, à midi et en fin de journée."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Écrivez de vraies réponses",
+          "texte": "Dans les questions où l'on écrit, un point ou un mot seul ne suffit pas. Écrivez au moins une phrase avec vos mots. Le formateur lit vos réponses."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Pour rendre votre travail, ce soir",
+          "elements": [
+            "Cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S : cela enregistre la page, mais pas vos réponses.",
+            "Envoyez le fichier au formateur sur Discord, en message privé."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Aujourd'hui, vous allez sur de vrais sites",
+          "texte": "Plusieurs missions se font sur Internet : un moteur de recherche, le site de documentation de Microsoft, le site MDN, GitHub. Vous lisez seulement : vous ne téléchargez rien et vous n'installez rien."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour commencer, une question. Vous y répondrez à nouveau ce soir."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e01",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Vous avez un problème informatique que vous ne savez pas régler. Que faites-vous, dans l'ordre ? Décrivez vos étapes avec vos mots.",
+          "reponseModele": "Je lis le message d'erreur. Je le cherche sur Internet. Je regarde plusieurs réponses et j'essaie la plus simple. Si ça ne marche pas, je demande de l'aide.",
+          "explicationCorrection": "Pas de mauvaise réponse ce matin. Ce soir, vous comparerez avec ce que vous aurez appris : lire le message exact, chercher avec de bons mots, choisir une source fiable, tester, noter la solution.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-2",
+      "titre": "Où chercher de l'aide ?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand on bloque, il existe plusieurs sources d'aide. Elles ne se valent pas : chacune a ses forces et ses pièges."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pensez à une question de droit. Vous pouvez lire le texte officiel au service public, demander à un voisin, lire un forum, ou regarder une vidéo. Le texte officiel est le plus sûr, mais pas toujours le plus facile à lire."
+        },
+        {
+          "type": "tableau",
+          "legende": "Les sources d'aide d'un technicien",
+          "entetes": [
+            "Source",
+            "Qui l'écrit ?",
+            "Point fort",
+            "Piège"
+          ],
+          "lignes": [
+            [
+              "Documentation officielle (Microsoft Learn, MDN…)",
+              "L'éditeur du logiciel, ou des experts reconnus.",
+              "Juste et à jour, en général.",
+              "Parfois difficile à lire."
+            ],
+            [
+              "Aide intégrée (commande /?, touche F1)",
+              "L'éditeur, dans le logiciel lui-même.",
+              "Correspond exactement à votre version.",
+              "Très courte."
+            ],
+            [
+              "Forum (questions et réponses)",
+              "N'importe qui.",
+              "Des cas réels, souvent le même problème que le vôtre.",
+              "Réponses anciennes, fausses ou dangereuses."
+            ],
+            [
+              "Tutoriel, blog",
+              "Une personne ou une entreprise.",
+              "Expliqué pas à pas, avec des images.",
+              "Peut dater, ou vendre un produit."
+            ],
+            [
+              "Vidéo",
+              "N'importe qui.",
+              "On voit les gestes.",
+              "Difficile de vérifier, parfois pour une autre version."
+            ],
+            [
+              "IA",
+              "Un programme qui prédit du texte plausible.",
+              "Rapide, explique simplement.",
+              "Invente parfois des options ou des menus (atelier IA, séance 10)."
+            ]
+          ]
+        },
+        {
+          "type": "definitions",
+          "elements": [
+            {
+              "terme": "Documentation",
+              "definition": "le mode d'emploi officiel d'un logiciel, d'une commande ou d'un langage."
+            },
+            {
+              "terme": "Éditeur",
+              "definition": "l'entreprise ou l'organisation qui fabrique le logiciel. Microsoft est l'éditeur de Windows."
+            },
+            {
+              "terme": "Version",
+              "definition": "l'édition d'un logiciel : Windows 10 ou Windows 11, par exemple. Les menus changent d'une version à l'autre."
+            }
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e02",
+          "type": "qcm_unique",
+          "question": "Quelle source est en général la plus fiable pour savoir ce que fait une option d'une commande Windows ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Une vidéo très regardée."
+            },
+            {
+              "id": "b",
+              "texte": "La documentation officielle de Microsoft."
+            },
+            {
+              "id": "c",
+              "texte": "Le premier message d'un forum."
+            },
+            {
+              "id": "d",
+              "texte": "Une IA."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "La documentation officielle est écrite par l'éditeur : c'est la source. Les autres peuvent être justes, mais il faut les vérifier avec elle.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s10-e03",
+          "type": "qcm_unique",
+          "question": "Un forum donne souvent le même problème que le vôtre. Quel est son principal piège ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Les réponses sont toujours en anglais."
+            },
+            {
+              "id": "b",
+              "texte": "Les réponses peuvent être anciennes, fausses ou dangereuses : n'importe qui peut écrire."
+            },
+            {
+              "id": "c",
+              "texte": "Il faut payer pour lire."
+            },
+            {
+              "id": "d",
+              "texte": "Il n'y a jamais de réponse."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Sur un forum, tout le monde peut répondre. Une réponse de 2012 pour Windows 7 peut ne plus marcher aujourd'hui. Il faut regarder la date, la version et la logique de la réponse.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s10-e04",
+          "type": "qcm_unique",
+          "question": "Pourquoi l'aide intégrée d'une commande (par exemple ipconfig /?) est-elle intéressante ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Elle correspond exactement à la version installée sur l'ordinateur."
+            },
+            {
+              "id": "b",
+              "texte": "Elle est plus longue que la documentation en ligne."
+            },
+            {
+              "id": "c",
+              "texte": "Elle répare les problèmes toute seule."
+            },
+            {
+              "id": "d",
+              "texte": "Elle donne des avis d'utilisateurs."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "L'aide intégrée vient avec le logiciel installé. Elle décrit donc exactement votre version, même sans Internet. Elle est courte : c'est un aide-mémoire.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 15
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-3",
+      "titre": "Mission 1 : lire une documentation",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une page de documentation est presque toujours rangée de la même façon. Quand on connaît ce rangement, on trouve vite."
+        },
+        {
+          "type": "tableau",
+          "legende": "Les parties d'une page de documentation",
+          "entetes": [
+            "Partie",
+            "À quoi elle sert"
+          ],
+          "lignes": [
+            [
+              "Description",
+              "Ce que fait la commande, en une ou deux phrases."
+            ],
+            [
+              "Syntaxe",
+              "Comment l'écrire. Ce qui est entre crochets [ ] est facultatif."
+            ],
+            [
+              "Paramètres (ou options)",
+              "La liste des options, une par ligne, avec leur rôle."
+            ],
+            [
+              "Exemples",
+              "Des cas concrets, prêts à recopier. Souvent la partie la plus utile."
+            ],
+            [
+              "S'applique à / version",
+              "Les versions concernées. À vérifier avec la vôtre."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme le mode d'emploi d'une machine à laver : la description, les boutons et leur rôle, puis des exemples de programmes."
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Partie A : l'aide intégrée"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Ouvrez l'invite de commandes : touche Windows, tapez « cmd », puis Entrée.",
+            "Tapez : ipconfig /?  puis Entrée.",
+            "Lisez la liste des options. Cherchez celle qui affiche le cache DNS."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "sous_titre",
+          "texte": "Partie B : la documentation en ligne"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Dans votre moteur de recherche, tapez : ipconfig Microsoft Learn",
+            "Ouvrez le résultat qui vient du site learn.microsoft.com.",
+            "Trouvez le tableau des paramètres, puis la partie « Exemples »."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que l'on voit (si vous ne pouvez pas faire la manipulation)",
+          "entetes": [
+            "Ce que l'on fait",
+            "Ce que l'on voit"
+          ],
+          "lignes": [
+            [
+              "ipconfig /?",
+              "Une aide en texte, avec la syntaxe, la liste des options (/all, /release, /renew, /flushdns, /displaydns, /registerdns…) et des exemples."
+            ],
+            [
+              "Page Microsoft Learn « ipconfig »",
+              "Une description, la syntaxe, un tableau « Paramètres » et une partie « Exemples ». Exemple donné : ipconfig /flushdns pour vider le cache DNS."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Sur Mac",
+          "texte": "La commande ipconfig de Windows n'existe pas sous cette forme sur Mac. Faites seulement la partie B, ou répondez avec le tableau « Ce que l'on voit »."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e05",
+          "type": "texte_libre",
+          "mode": "comparaison",
+          "question": "Dans l'aide de ipconfig, quelle option affiche le contenu du cache DNS ? Écrivez-la, avec la barre oblique.",
+          "reponsesAcceptees": [
+            "/displaydns",
+            "displaydns",
+            "ipconfig /displaydns"
+          ],
+          "fautesAcceptees": 1,
+          "reponseModele": "/displaydns",
+          "explicationCorrection": "/displaydns affiche le cache DNS (les noms déjà cherchés). /flushdns le vide. Les deux noms se ressemblent : on lit bien la description de chaque option.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e06",
+          "type": "qcm_unique",
+          "question": "Dans la syntaxe d'une documentation, vous lisez : ipconfig [/all]. Que veulent dire les crochets ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Qu'il faut taper les crochets."
+            },
+            {
+              "id": "b",
+              "texte": "Que /all est facultatif : on peut l'ajouter ou non."
+            },
+            {
+              "id": "c",
+              "texte": "Que /all est obligatoire."
+            },
+            {
+              "id": "d",
+              "texte": "Que l'option est dangereuse."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Dans une syntaxe, les crochets signalent une partie facultative. On ne les tape pas. On tape ipconfig, ou ipconfig /all.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e07",
+          "type": "qcm_unique",
+          "question": "Sur la page Microsoft Learn, quelle partie est la plus utile pour savoir quoi taper concrètement ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "La partie « Exemples »."
+            },
+            {
+              "id": "b",
+              "texte": "Le pied de page."
+            },
+            {
+              "id": "c",
+              "texte": "La liste des langues."
+            },
+            {
+              "id": "d",
+              "texte": "Le menu de gauche."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Les exemples montrent la commande complète dans un cas réel. On les lit après la description, pour vérifier qu'on a bien compris.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s10-e08",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Comparez l'aide intégrée (ipconfig /?) et la page Microsoft Learn. Donnez une différence que vous avez remarquée.",
+          "reponseModele": "L'aide intégrée est courte et marche sans Internet. La page Microsoft Learn explique plus, avec un tableau et des exemples, et on peut la lire dans la langue de son choix.",
+          "explicationCorrection": "Plusieurs réponses sont bonnes : la page en ligne est plus longue et plus expliquée ; l'aide intégrée est courte, sans Internet, et correspond à la version installée ; la page en ligne a des liens et une date.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-4",
+      "titre": "Bien chercher : écrire une bonne recherche",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un moteur de recherche ne comprend pas une phrase comme un humain. Il cherche des **mots**. Bien choisir ses mots change tout."
+        },
+        {
+          "type": "tableau",
+          "legende": "Les bons réflexes",
+          "entetes": [
+            "Réflexe",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Recopier le message d'erreur exact, entre guillemets",
+              "\"DNS_PROBE_FINISHED_NXDOMAIN\""
+            ],
+            [
+              "Ajouter le nom du logiciel et sa version",
+              "Outlook 2021, Windows 11"
+            ],
+            [
+              "Garder les mots importants, retirer le reste",
+              "imprimante hors ligne Windows 11 (pas « bonjour, mon imprimante ne veut plus… »)"
+            ],
+            [
+              "Chercher sur un seul site avec site:",
+              "flushdns site:learn.microsoft.com"
+            ],
+            [
+              "Exclure un mot avec le signe moins",
+              "imprimante hors ligne -HP"
+            ],
+            [
+              "Filtrer par date (menu « Outils » ou « Date » du moteur)",
+              "Résultats de moins d'un an"
+            ],
+            [
+              "Essayer en anglais si rien ne sort en français",
+              "printer offline Windows 11"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme au guichet d'une gare : « un billet pour Melun, demain 8 h » marche mieux que « bonjour, je voudrais partir quelque part demain »."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Les guillemets",
+          "texte": "Avec des guillemets, le moteur cherche exactement cette suite de mots, dans cet ordre. Très utile pour un message d'erreur ou un code."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e09",
+          "type": "qcm_unique",
+          "question": "Le navigateur affiche « DNS_PROBE_FINISHED_NXDOMAIN ». Quelle recherche est la meilleure ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "internet marche pas"
+            },
+            {
+              "id": "b",
+              "texte": "\"DNS_PROBE_FINISHED_NXDOMAIN\" Chrome"
+            },
+            {
+              "id": "c",
+              "texte": "pourquoi mon ordinateur est cassé aidez-moi"
+            },
+            {
+              "id": "d",
+              "texte": "DNS"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le message exact entre guillemets, plus le nom du navigateur : on tombe sur des pages qui parlent précisément de cette erreur. « DNS » seul est trop large.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e10",
+          "type": "qcm_unique",
+          "question": "Que fait la recherche : flushdns site:learn.microsoft.com ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Elle vide le cache DNS de l'ordinateur."
+            },
+            {
+              "id": "b",
+              "texte": "Elle cherche le mot flushdns seulement sur le site learn.microsoft.com."
+            },
+            {
+              "id": "c",
+              "texte": "Elle ouvre le site de Microsoft."
+            },
+            {
+              "id": "d",
+              "texte": "Elle cherche partout sauf sur Microsoft."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "site: limite la recherche à un seul site. Pratique pour aller droit à la documentation officielle. Taper cette ligne dans un moteur ne lance aucune commande sur l'ordinateur.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e11",
+          "type": "qcm_unique",
+          "question": "Vous cherchez de l'aide pour un menu de Windows 11. Les premiers résultats datent de 2015. Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je suis le premier résultat."
+            },
+            {
+              "id": "b",
+              "texte": "J'ajoute « Windows 11 » à la recherche et je filtre les résultats récents."
+            },
+            {
+              "id": "c",
+              "texte": "J'abandonne."
+            },
+            {
+              "id": "d",
+              "texte": "Je cherche « Windows » seulement."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "En 2015, Windows 11 n'existait pas : les menus décrits sont sans doute différents. On précise la version et on filtre par date.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e12",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Un utilisateur écrit : « Bonjour, depuis la mise à jour d'hier, quand j'ouvre Outlook sur mon PC Windows 11, il me dit 'Impossible de démarrer Microsoft Outlook'. Que faire ? » Écrivez la recherche que vous tapez dans le moteur.",
+          "reponseModele": "\"Impossible de démarrer Microsoft Outlook\" Windows 11 mise à jour",
+          "explicationCorrection": "Une bonne recherche garde le message exact entre guillemets, le logiciel et la version, et retire les mots inutiles (bonjour, hier, que faire).",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-5",
+      "titre": "Mission 2 : le code 429 sur MDN",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Dans les séances 6 et 8, vous avez vu les codes 200, 304, 404 et 500. Il en existe beaucoup d'autres. Vous n'avez pas besoin de les connaître : vous devez savoir **les trouver**."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "MDN Web Docs est un site de documentation sur le web, tenu par Mozilla (l'organisation qui fait Firefox) avec des contributeurs. Beaucoup de pages existent en français."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Dans votre moteur de recherche, tapez : MDN 429",
+            "Ouvrez le résultat du site developer.mozilla.org.",
+            "Si la page est en anglais, cherchez le menu des langues et choisissez Français, s'il existe.",
+            "Lisez la définition, puis l'exemple."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que l'on voit (si vous ne pouvez pas faire la manipulation)",
+          "entetes": [
+            "Ce que l'on fait",
+            "Ce que l'on voit"
+          ],
+          "lignes": [
+            [
+              "Recherche « MDN 429 »",
+              "Un résultat « 429 Too Many Requests » sur developer.mozilla.org."
+            ],
+            [
+              "Page du code 429",
+              "Définition : le client a envoyé trop de requêtes en peu de temps (« limitation du débit »). La réponse peut contenir l'en-tête Retry-After, qui dit combien de temps attendre. Exemple : Retry-After: 3600."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Un en-tête",
+          "texte": "Un en-tête est une ligne d'information envoyée avec la réponse du serveur, avant le contenu. Vous en avez vu dans l'onglet Réseau (séances 7 et 9)."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e13",
+          "type": "qcm_unique",
+          "question": "D'après MDN, que veut dire le code 429 ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "La page n'existe pas."
+            },
+            {
+              "id": "b",
+              "texte": "Le client a envoyé trop de requêtes en peu de temps."
+            },
+            {
+              "id": "c",
+              "texte": "Le serveur est en panne."
+            },
+            {
+              "id": "d",
+              "texte": "Le fichier n'a pas changé."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "429 « Too Many Requests » : trop de demandes en peu de temps. Le serveur demande de ralentir. C'est ce qu'on appelle la limitation du débit.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e14",
+          "type": "texte_libre",
+          "mode": "comparaison",
+          "question": "Quel en-tête de la réponse dit combien de temps attendre avant de réessayer ? Écrivez son nom.",
+          "reponsesAcceptees": [
+            "Retry-After",
+            "retry after",
+            "retryafter"
+          ],
+          "fautesAcceptees": 1,
+          "reponseModele": "Retry-After",
+          "explicationCorrection": "Retry-After veut dire « réessayer après ». Dans l'exemple de MDN, Retry-After: 3600 veut dire 3 600 secondes, soit une heure.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e15",
+          "type": "qcm_unique",
+          "question": "Dans l'exemple de MDN, Retry-After: 3600. Combien de temps faut-il attendre ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "3 600 minutes."
+            },
+            {
+              "id": "b",
+              "texte": "1 heure."
+            },
+            {
+              "id": "c",
+              "texte": "36 secondes."
+            },
+            {
+              "id": "d",
+              "texte": "1 jour."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "La valeur est en secondes : 3 600 secondes = 60 minutes = 1 heure.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e16",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Une collègue reçoit une erreur 429 en utilisant un outil en ligne. Expliquez-lui en 2 phrases, avec des mots simples, ce qui se passe et quoi faire.",
+          "reponseModele": "L'outil a reçu trop de demandes de ta part en peu de temps, alors il te demande de ralentir. Attends un moment avant de réessayer, et ne clique pas plusieurs fois de suite.",
+          "explicationCorrection": "Une bonne réponse dit que l'outil a reçu trop de demandes en peu de temps, et qu'il faut attendre avant de réessayer, sans cliquer en boucle.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-6",
+      "titre": "Trier les sources : 5 questions",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez trouvé une réponse. Avant de l'appliquer, posez-vous 5 questions. C'est la même idée que les sources fiables de l'atelier IA."
+        },
+        {
+          "type": "tableau",
+          "legende": "Les 5 questions avant d'appliquer une solution",
+          "entetes": [
+            "Question",
+            "Pourquoi"
+          ],
+          "lignes": [
+            [
+              "Qui l'écrit ?",
+              "L'éditeur, un expert, ou un inconnu ?"
+            ],
+            [
+              "De quand date-t-elle ?",
+              "Une solution de 2014 peut ne plus marcher."
+            ],
+            [
+              "Pour quelle version ?",
+              "Windows 10 et Windows 11 n'ont pas les mêmes menus."
+            ],
+            [
+              "Est-ce le même problème que le mien ?",
+              "Même message, même logiciel, même situation ?"
+            ],
+            [
+              "Est-ce sans risque ?",
+              "Pas de téléchargement inconnu, pas de protection désactivée, pas de commande incomprise."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme une rumeur au marché et une affiche de la mairie : l'une peut être juste, mais on vérifie avec l'autre."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Les solutions dangereuses",
+          "elements": [
+            "Télécharger un « outil de réparation miracle » sur un site inconnu.",
+            "Désactiver l'antivirus ou le pare-feu « pour tester ».",
+            "Coller une commande que l'on ne comprend pas.",
+            "Donner son mot de passe à quelqu'un qui propose de l'aide."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e17",
+          "type": "qcm_unique",
+          "question": "Vous cherchez une solution pour Windows 11. Laquelle de ces sources choisissez-vous en premier ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Un blog de 2013, « Astuces Windows 7 »."
+            },
+            {
+              "id": "b",
+              "texte": "Une vidéo sans date, de 15 minutes, sans explication écrite."
+            },
+            {
+              "id": "c",
+              "texte": "Une page de support de Microsoft, qui indique « s'applique à Windows 11 »."
+            },
+            {
+              "id": "d",
+              "texte": "Un message de forum : « moi j'ai tout réinstallé, ça marche »."
+            }
+          ],
+          "reponseCorrecte": "c",
+          "explicationCorrection": "Elle répond aux 5 questions : l'éditeur écrit, la version est la bonne, et la page est maintenue. Le blog date et parle de Windows 7. Tout réinstaller est disproportionné.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e18",
+          "type": "qcm_multiple",
+          "question": "Un site propose : « Téléchargez SuperFixPC.exe : il répare tous les problèmes en 1 clic ! ». Quels signaux doivent vous alerter ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Un programme à télécharger depuis un site inconnu."
+            },
+            {
+              "id": "b",
+              "texte": "La promesse de tout réparer."
+            },
+            {
+              "id": "c",
+              "texte": "« En 1 clic » : on ne sait pas ce qu'il fait."
+            },
+            {
+              "id": "d",
+              "texte": "Le nom finit par .exe : c'est un programme qui va s'exécuter."
+            },
+            {
+              "id": "e",
+              "texte": "Rien : c'est sûrement utile."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "c",
+            "d"
+          ],
+          "explicationCorrection": "Un programme .exe peut tout faire sur l'ordinateur. Promesse miracle et site inconnu : c'est un piège classique, parfois un virus. Un technicien ne l'installe pas, surtout sur le poste d'un autre.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s10-e19",
+          "type": "qcm_unique",
+          "question": "Deux pages donnent des solutions différentes. L'une est la documentation officielle, l'autre un blog. Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je suis le blog, il est plus facile à lire."
+            },
+            {
+              "id": "b",
+              "texte": "Je fais confiance à la documentation officielle, et je regarde si le blog parle d'une autre version."
+            },
+            {
+              "id": "c",
+              "texte": "J'applique les deux en même temps."
+            },
+            {
+              "id": "d",
+              "texte": "Je n'applique aucune des deux."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "En cas de désaccord, la source officielle l'emporte. Souvent, le blog décrit une ancienne version : c'est la question « pour quelle version ? ».",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-7",
+      "titre": "Lire un fil de forum",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un fil de forum, c'est une question posée par quelqu'un, puis les réponses des autres. Sur certains sites, on peut voter pour les réponses utiles."
+        },
+        {
+          "type": "tableau",
+          "legende": "Les éléments d'un fil",
+          "entetes": [
+            "Élément",
+            "Ce qu'il apporte"
+          ],
+          "lignes": [
+            [
+              "La question",
+              "Le problème de quelqu'un. Est-ce vraiment le même que le vôtre ?"
+            ],
+            [
+              "La date de la question et des réponses",
+              "Une réponse ancienne peut ne plus marcher."
+            ],
+            [
+              "La réponse acceptée (souvent marquée d'une coche)",
+              "Celle qui a marché pour la personne qui a posé la question. Pas forcément pour vous."
+            ],
+            [
+              "Les votes",
+              "Combien de personnes l'ont trouvée utile."
+            ],
+            [
+              "Les commentaires sous une réponse",
+              "Souvent : « ne marche plus depuis la version X ». À lire !"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les questions suivantes décrivent un fil de forum fictif. Chaque question rappelle ce dont vous avez besoin."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e20",
+          "type": "qcm_unique",
+          "question": "Dans un fil de forum, la réponse acceptée date de 2014. En dessous, un commentaire de 2025 dit : « Ne marche plus sur Windows 11, le menu a changé. » Vous êtes sur Windows 11. Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'applique la réponse acceptée : elle est cochée."
+            },
+            {
+              "id": "b",
+              "texte": "Je tiens compte du commentaire et je cherche une solution récente pour Windows 11."
+            },
+            {
+              "id": "c",
+              "texte": "J'ignore le commentaire : il est plus récent, donc moins fiable."
+            },
+            {
+              "id": "d",
+              "texte": "Je poste « moi aussi » dans le fil."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "La coche veut dire « a marché pour celui qui a posé la question, en 2014 ». Le commentaire récent est une information précieuse : on lit toujours sous la réponse.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s10-e21",
+          "type": "qcm_unique",
+          "question": "Dans un fil, la question dit : « Mon imprimante HP n'imprime plus sous Windows 10. » Vous avez une imprimante Canon sous Windows 11. Ce fil vous aide-t-il ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Oui, sûrement : c'est une imprimante."
+            },
+            {
+              "id": "b",
+              "texte": "Peut-être, mais avec prudence : la marque et la version de Windows sont différentes."
+            },
+            {
+              "id": "c",
+              "texte": "Non, jamais."
+            },
+            {
+              "id": "d",
+              "texte": "Oui, si la réponse a beaucoup de votes."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "C'est la question « est-ce le même problème que le mien ? ». Certaines idées générales peuvent servir (vérifier le câble, la file d'attente). Les manipulations propres à HP ou à Windows 10, non.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s10-e22",
+          "type": "qcm_unique",
+          "question": "Une réponse de forum a 120 votes. Elle conseille de désactiver l'antivirus pour que le logiciel s'installe. Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je le fais : 120 personnes ne peuvent pas se tromper."
+            },
+            {
+              "id": "b",
+              "texte": "Je ne le fais pas seul : c'est une solution risquée. Je cherche une autre solution ou je demande au service informatique."
+            },
+            {
+              "id": "c",
+              "texte": "Je désactive l'antivirus pour toujours."
+            },
+            {
+              "id": "d",
+              "texte": "Je vote pour la réponse."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Les votes disent qu'une réponse a aidé des gens. Ils ne disent pas qu'elle est sans risque. Désactiver une protection, c'est une décision à faire valider.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-8",
+      "titre": "Mission 3 : la documentation de cet atelier",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Les projets informatiques ont souvent une documentation dans un fichier appelé **README** (« lisez-moi »). C'est la première chose à lire quand on arrive sur un projet."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cet atelier a son README, sur GitHub, un site où les développeurs rangent et partagent leur code. Le code de l'atelier est public : tout le monde peut le lire."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Ouvrez la page : github.com/Ikonik-Dev/atelierweb",
+            "Descendez sous la liste des fichiers : le README s'affiche.",
+            "Trouvez la partie « 2. Tester sur son ordinateur ».",
+            "Trouvez aussi « Les pièges du format JSON »."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que l'on voit (si vous ne pouvez pas faire la manipulation)",
+          "entetes": [
+            "Ce que l'on fait",
+            "Ce que l'on voit"
+          ],
+          "lignes": [
+            [
+              "Page github.com/Ikonik-Dev/atelierweb",
+              "La liste des dossiers (content, css, js…), puis le README : « Atelier « Culture informatique et Web » », avec un sommaire."
+            ],
+            [
+              "Partie « 2. Tester sur son ordinateur »",
+              "Ouvrir index.html par double-clic ne fonctionne pas : les navigateurs bloquent la lecture des fichiers JSON. Il faut un petit serveur local, par exemple avec Python : python -m http.server 8000, puis http://localhost:8000."
+            ],
+            [
+              "Partie « Les pièges du format JSON »",
+              "Un tableau des erreurs : virgule après le dernier élément, commentaire interdit, guillemets simples interdits…"
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Vous reconnaissez des choses",
+          "texte": "Les fichiers JSON des séances, le port 8000, localhost : vous avez vu tout cela dans les séances 8 et 9. Le README les utilise."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e23",
+          "type": "texte_libre",
+          "mode": "comparaison",
+          "question": "D'après le README, quelle commande Python lance un petit serveur local pour tester l'atelier ? Recopiez-la.",
+          "reponsesAcceptees": [
+            "python -m http.server 8000",
+            "python -m http.server",
+            "python3 -m http.server 8000"
+          ],
+          "fautesAcceptees": 2,
+          "reponseModele": "python -m http.server 8000",
+          "explicationCorrection": "python -m http.server 8000 lance un petit serveur sur le port 8000 de votre ordinateur. On ouvre ensuite http://localhost:8000 : localhost, c'est « cet ordinateur-ci ».",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e24",
+          "type": "qcm_unique",
+          "question": "D'après le README, pourquoi ouvrir index.html par double-clic ne fonctionne pas ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Parce que le fichier est abîmé."
+            },
+            {
+              "id": "b",
+              "texte": "Parce que les navigateurs bloquent la lecture des fichiers JSON quand la page est ouverte comme un simple fichier."
+            },
+            {
+              "id": "c",
+              "texte": "Parce qu'il faut un mot de passe."
+            },
+            {
+              "id": "d",
+              "texte": "Parce que GitHub est en panne."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "C'est une protection des navigateurs. Les séances sont dans des fichiers JSON : sans serveur, l'atelier ne peut pas les lire.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e25",
+          "type": "qcm_multiple",
+          "question": "D'après le README, quelles erreurs rendent un fichier JSON illisible ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Une virgule après le dernier élément."
+            },
+            {
+              "id": "b",
+              "texte": "Un commentaire, comme // ma note."
+            },
+            {
+              "id": "c",
+              "texte": "Des guillemets simples 'texte'."
+            },
+            {
+              "id": "d",
+              "texte": "Une apostrophe dans un texte, comme « l'adresse »."
+            },
+            {
+              "id": "e",
+              "texte": "Des guillemets français « » dans un texte."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explicationCorrection": "Le JSON interdit la virgule finale, les commentaires et les guillemets simples. L'apostrophe et les guillemets français dans un texte ne posent aucun problème : le README le précise.",
+          "difficulte": "difficile",
+          "tempsMinimumSecondes": 30
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-9",
+      "titre": "Les cas du technicien",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "À vous de jouer au technicien. Pour chaque cas, cherchez vraiment sur Internet, avec les réflexes de l'étape 4 et les 5 questions de l'étape 6."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Notez la source que vous avez utilisée (le nom du site suffit)."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e26",
+          "type": "qcm_unique",
+          "question": "Cas 1. Chrome affiche « DNS_PROBE_FINISHED_NXDOMAIN » pour un seul site. Cherchez ce message. Que veut dire NXDOMAIN ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Le site est trop lent."
+            },
+            {
+              "id": "b",
+              "texte": "Le DNS répond que ce nom de domaine n'existe pas (il ne trouve pas d'adresse IP pour ce nom)."
+            },
+            {
+              "id": "c",
+              "texte": "Le serveur a envoyé une erreur 500."
+            },
+            {
+              "id": "d",
+              "texte": "Le câble est débranché."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "NXDOMAIN veut dire « domaine inexistant ». Le DNS n'a pas trouvé d'adresse pour ce nom : faute de frappe, nom de domaine non renouvelé, ou souci de DNS. Lien avec la séance 9 : le trajet s'arrête au DNS.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s10-e27",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Cas 1, suite. Donnez 2 vérifications à faire, dans l'ordre, et la source où vous les avez trouvées.",
+          "reponseModele": "1. Vérifier que l'adresse est bien écrite. 2. Vider le cache DNS avec ipconfig /flushdns, puis réessayer. Source : documentation Microsoft (ipconfig) et une page d'aide de Google Chrome.",
+          "explicationCorrection": "D'abord le plus simple : l'adresse est-elle bien écrite ? Ensuite : le site marche-t-il sur un autre appareil ? Puis vider le cache DNS (ipconfig /flushdns). La source doit être nommée.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        },
+        {
+          "id": "s10-e28",
+          "type": "qcm_unique",
+          "question": "Cas 2. Windows Update affiche le code 0x80070005. Cherchez ce code. Que veut-il dire, le plus souvent ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Plus de place sur le disque."
+            },
+            {
+              "id": "b",
+              "texte": "Accès refusé : un problème de droits."
+            },
+            {
+              "id": "c",
+              "texte": "Pas de connexion Internet."
+            },
+            {
+              "id": "d",
+              "texte": "Mise à jour réussie."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "0x80070005 correspond à « Accès refusé » : il manque des droits pour faire l'opération. Rechercher le code exact donne vite la réponse : c'est l'intérêt de recopier le message tel quel.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s10-e29",
+          "type": "qcm_unique",
+          "question": "Cas 3. Un utilisateur a trouvé une vidéo : « Collez ce script PowerShell pour accélérer Windows de 300 % ». Il vous demande votre avis. Que répondez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Vas-y, la vidéo a beaucoup de vues. »"
+            },
+            {
+              "id": "b",
+              "texte": "« Non : on ne lance pas un script qu'on ne comprend pas, et la promesse est irréaliste. Montrons-le au service informatique. »"
+            },
+            {
+              "id": "c",
+              "texte": "« Lance-le en administrateur, ce sera plus efficace. »"
+            },
+            {
+              "id": "d",
+              "texte": "« Lance-le sur mon ordinateur d'abord. »"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Promesse miracle, script incompris, source non vérifiable : les trois signaux d'alerte. Un script PowerShell peut modifier ou supprimer beaucoup de choses (atelier IA, séance 10).",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-10",
+      "titre": "Écrire sa fiche de résolution",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Quand on a trouvé une solution, on la note. La prochaine fois, on gagne du temps. Et un collègue peut s'en servir : c'est le début de la **documentation technique**."
+        },
+        {
+          "type": "tableau",
+          "legende": "Le modèle de fiche de résolution",
+          "entetes": [
+            "Rubrique",
+            "Ce qu'on écrit"
+          ],
+          "lignes": [
+            [
+              "Titre",
+              "Le problème en quelques mots : « Un seul site ne s'ouvre pas : DNS_PROBE_FINISHED_NXDOMAIN »."
+            ],
+            [
+              "Symptôme",
+              "Ce que voit l'utilisateur, avec le message exact."
+            ],
+            [
+              "Cause",
+              "Pourquoi cela arrive, si on le sait."
+            ],
+            [
+              "Solution",
+              "Les étapes, dans l'ordre, une action par ligne."
+            ],
+            [
+              "Source",
+              "Le site utilisé, avec sa date si possible."
+            ],
+            [
+              "Testé sur",
+              "La version (Windows 11, Chrome…) et la date du test."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme une recette de cuisine écrite pour quelqu'un d'autre : les ingrédients, les étapes dans l'ordre, et ce qu'on doit obtenir."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si vous êtes bloqué",
+          "texte": "Essayez d'abord seul quelques minutes. Ensuite, écrivez au formateur sur Discord. Dites le numéro de la séance et de l'exercice."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e30",
+          "type": "qcm_unique",
+          "question": "Pourquoi écrire « Testé sur : Windows 11, le 30 novembre 2026 » dans une fiche ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Pour faire joli."
+            },
+            {
+              "id": "b",
+              "texte": "Pour que le lecteur sache si la solution correspond à sa version, et si elle est récente."
+            },
+            {
+              "id": "c",
+              "texte": "Parce que c'est obligatoire par la loi."
+            },
+            {
+              "id": "d",
+              "texte": "Pour savoir qui a écrit la fiche."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Ce sont les questions « de quand ? » et « pour quelle version ? », appliquées à sa propre documentation. Dans un an, le lecteur saura si la fiche est encore à jour.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e31",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Écrivez votre fiche de résolution pour un des cas de l'étape 9, avec les 6 rubriques du modèle.",
+          "reponseModele": "Titre : un seul site ne s'ouvre pas (DNS_PROBE_FINISHED_NXDOMAIN). Symptôme : Chrome affiche DNS_PROBE_FINISHED_NXDOMAIN pour un site, les autres marchent. Cause : le DNS ne trouve pas d'adresse pour ce nom. Solution : 1. vérifier l'orthographe de l'adresse ; 2. essayer sur un autre appareil ; 3. ipconfig /flushdns puis réessayer ; 4. sinon, signaler le site au service informatique. Source : documentation Microsoft ipconfig. Testé sur : Windows 11, Chrome, le 30/11/2026.",
+          "explicationCorrection": "Une bonne fiche a les 6 rubriques, un message d'erreur exact, des étapes dans l'ordre et une source nommée. Elle doit pouvoir servir à un collègue qui n'était pas là.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 60
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-11",
+      "titre": "Pour aller plus loin (au choix) : l'IA et la source",
+      "auChoix": true,
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cette étape est au choix. Faites-la si vous avez fini les autres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une IA peut aider à chercher. Mais une bonne habitude : **toujours retrouver la source**."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Demandez à une IA : « Quelle option de ipconfig affiche le cache DNS ? »",
+            "Notez sa réponse.",
+            "Vérifiez dans la documentation de Microsoft (étape 3)."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Pas d'outil d'IA ?",
+          "texte": "Répondez aux questions avec ce que vous avez appris dans l'atelier IA : la question porte sur la méthode, pas sur un outil précis."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e32",
+          "type": "qcm_unique",
+          "question": "L'IA vous donne une option de commande. Quelle est la bonne habitude ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "L'utiliser directement."
+            },
+            {
+              "id": "b",
+              "texte": "Retrouver l'option dans la documentation officielle avant de l'utiliser."
+            },
+            {
+              "id": "c",
+              "texte": "Demander à l'IA si elle est sûre."
+            },
+            {
+              "id": "d",
+              "texte": "Demander à une deuxième IA."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Une IA peut inventer une option au nom plausible. La documentation officielle tranche. Demander « es-tu sûre ? » ne vérifie rien.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s10-e33",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Qu'a répondu l'IA ? Était-ce juste, d'après la documentation de Microsoft ?",
+          "reponseModele": "L'IA a répondu ipconfig /displaydns. J'ai vérifié sur Microsoft Learn : c'est juste, l'option affiche le contenu du cache DNS.",
+          "explicationCorrection": "Ce qui compte : avoir comparé la réponse de l'IA avec la documentation, et dire si elles sont d'accord.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 30
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-12",
+      "titre": "Bilan et preuve de travail",
+      "blocs": [
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "À retenir",
+          "elements": [
+            "La documentation officielle est la source. L'aide intégrée (/?) correspond à votre version.",
+            "Une page de documentation : description, syntaxe, paramètres, exemples, version.",
+            "Bien chercher : le message exact entre guillemets, le logiciel, la version, des mots-clés.",
+            "Avant d'appliquer : qui, quand, quelle version, même problème, sans risque ?",
+            "Sur un forum : la date, les commentaires, et jamais de solution dangereuse.",
+            "On note la solution dans une fiche : symptôme, cause, solution, source, testé sur."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce matin, vous avez répondu à une question. Répondez à la même question maintenant, puis comparez."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Avant le rendez-vous Discord de fin de journée",
+          "elements": [
+            "Ouvrez « Plan de la séance », en bas de la page. Vérifiez qu'aucun exercice n'est marqué « (à faire) ».",
+            "Cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S.",
+            "Envoyez le fichier au formateur sur Discord, en message privé."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e34",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Vous avez un problème informatique que vous ne savez pas régler. Que faites-vous, dans l'ordre ? Répondez avec vos mots, puis comparez avec votre réponse de ce matin.",
+          "reponseModele": "Je recopie le message d'erreur exact. Je le cherche entre guillemets, avec le logiciel et la version. Je lis d'abord la documentation officielle, puis des forums récents. Je vérifie que c'est le même problème et que c'est sans risque. Je teste, puis j'écris une fiche de résolution.",
+          "explicationCorrection": "L'idée importante : lire le message exact, chercher avec de bons mots, préférer la documentation officielle, vérifier la date et la version, refuser les solutions dangereuses, tester, puis noter la solution.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    }
+  ]
+}
